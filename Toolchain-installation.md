@@ -8,3 +8,6 @@ http://wiki.ros.org/indigo/Installation/Ubuntu
 https://pixhawk.org/dev/toolchain_installation_lin
 
 note:instal gcc VERSION 4.7
+
+-Install Kermit
+https://pixhawk.org/users/serial_connection?s[]=kermit
